@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Open Sans', Poppins, sans-serif;
+    text-decoration: none;
+}
+
+p {
+    font-family: Poppins, sans-serif;
+
+}
+
+h1 {
+    font-family: "Great Vibes", cursive;
+
+}
+
+.container {
+    width: 100%;
+    max-width: 1430px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid #aaa3;
+}
+
+.top-row {
+    width: 100%;
+    background-color: rgb(20, 78, 36);
+    color: #fff;
+}
+
+.top-row .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+}
+
+.top-row .container .col {
+    display: flex;
+    gap: 2rem;
+}
+
+.top-row .container .line {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 13px;
+    line-height: 13px;
+    color: #fafafa;
+}
+
+.top-row .container .line .icon {
+    font-size: 15px;
+    color: #fff;
+}
+
+.top-row .container strong {
+    padding: 4px 10px;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.main-row {
+    padding: 1rem 0rem;
+    background-color: #fff;
+}
+
+.main-row .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-row .container .logo {
+    font-family: "Great Vibes", cursive;
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    color: rgb(20, 78, 36);
+    display: flex;
+    gap: 0.3rem;
+}
+
+.main-row .container .logo span {
+    display: block;
+    width: 20px;
+    height: 26px;
+    background-color: rgb(20, 78, 36);
+    position: relative;
+}
+
+.main-row .container .logo span::before {
+    display: block;
+    width: 10px;
+    height: 26px;
+    background-color: #fff;
+    position: absolute;
+    content: '';
+    left: 0;
+    bottom: 0;
+    height: 80%;
+}
+
+
+.main-row .controls {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.main-row .controls .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #fff;
+    background-color: rgba(20, 78, 36, 0.5);
+    position: relative;
+    cursor: pointer;
+    transition: all 1s;
+}
+
+.main-row .controls .icon:nth-child(2) {
+
+    background-color: rgba(136, 67, 34, 0.5);
+}
+
+.main-row .controls .icon:nth-child(3) {
+
+    background-color: rgba(34, 88, 136, 0.5);
+}
+
+.main-row .controls .icon:nth-child(4) {
+
+    background-color: rgba(136, 37, 34, 0.5);
+}
+
+.main-row .controls .icon:hover {
+    transform: scale(1.1);
+}
+
+
+.main-row .controls .strong {
+    font-size: 18px;
+    line-height: 18px;
+    color: #000;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    background-color: #f6f3f3;
+    border-radius: 0.4rem;
+}
+
+@media (max-width:780px) {
+
+    .col-lg {
+        display: none !important;
+    }
+}
+
+body {
+    background-color: #f7feef;
+}
+
+.hero {
+    width: 100%;
+    min-height: 100vh;
+    background: url(./images/hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero .cols{
+    padding: 6rem 0rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+    gap: 2rem;
+}
+
+.hero .subtitle {
+    font-size: 16px;
+    line-height: 30px;
+    font-weight: 500;
+    color: rgba(34, 88, 136, 0.5);
+    text-transform: uppercase;
+    padding-left: 0.4rem;
+}
+
+.hero .title {
+    padding-top: 2rem;
+    font-size: 60px;
+    line-height: 60px;
+    font-weight: 700;
+    color: rgba(136, 37, 34, 0.5);
+    letter-spacing: 3px;
+}
+
+.hero .desc {
+    padding: 1rem 0rem;
+    max-width: 400px;
+}
+
+.hero .desc p {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(60, 55, 55, 0.8);
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero .buttons {
+    padding: 1rem 0rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.hero .buttons .btn {
+    font-family: 'Poppins', sans-serif;
+    padding: 0.7rem 1.4rem;
+    border-radius: 0.3rem;
+    background-color: rgba(34, 88, 136, 0.7);
+    color: #fff;
+    font-size: 14px;
+    line-height: 14px;
+    cursor: pointer;
+    transition: all 1s;
+    border: none;
+}
+
+.hero .buttons .btn-shop {
+    background-color: rgba(136, 37, 34, 0.7);
+}
+
+.hero .buttons .btn-shop:hover {
+    background-color: rgba(88, 33, 31, 0.7);
+}
+
+.hero .buttons .btn-info:hover {
+    background-color: rgba(21, 55, 85, 0.7);
+}
